@@ -20,6 +20,11 @@ Provides a simple CRUDL UI, AngularJS component.  This is a hybrid Angular2 appl
 
 Provides a simple UI using blaze.
 
+
+### [`react`](https://github.com/trajano/meteor-boilerplate/tree/react)
+
+Provides a simple UI using ReactJS.
+
 ## Tags 
 
 ### `baseline` 
